@@ -1,6 +1,6 @@
 ## Security Vulnerabilities
 
-If you discover a security vulnerability, please send an e-mail to myself via [bugs@codewithross.com](mailto:bugs@codewithross.com).
+If you discover a security vulnerability, please contact me via www.codewithprompts.com/contact.
 All security vulnerabilities will be promptly addressed.
 
 ## License
