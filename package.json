@@ -8,6 +8,9 @@
     "type": "git",
     "url": "git+https://github.com/rossedlin/edlin-js.git"
   },
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
     "test": "jest"
   },
